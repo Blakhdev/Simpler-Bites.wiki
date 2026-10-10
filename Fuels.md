@@ -1,0 +1,16 @@
+# Additional Fuels
+
+Simpler Bites lets several vanilla items burn in a furnace as fuel.
+
+| Fuel group | Items | Burn time |
+| --- | --- | ---: |
+| Paper | Paper, maps, filled maps, and banner patterns | 100 ticks (5 seconds) |
+| Books | Book, Book and Quill, and Written Book | 300 ticks (15 seconds) |
+| Leaves | Oak, birch, dark oak, jungle, azalea, flowering azalea, spruce, acacia, cherry, and mangrove leaves | 50 ticks (2.5 seconds) |
+| Plants | Selected vanilla plants and flowers listed below | 50 ticks (2.5 seconds) |
+| Weak Fuel | String, feather, cobweb, and spider eye | 60 ticks (3 seconds) |
+| Dried Rotten Flesh Block | The block made from nine Dried Rotten Flesh | 2,400 ticks (120 seconds) |
+
+## Plant Fuel List
+
+The Plant Fuel group includes grass, wheat, rose bush, peony, lilac, tall grass, fern, large fern, vine, hanging roots, glow lichen, pink petals, spore blossom, big dripleaf, small dripleaf, lily pad, sunflower, cornflower, dandelion, poppy, blue orchid, azure bluet, allium, oxeye daisy, lily of the valley, red tulip, pink tulip, white tulip, and orange tulip.
