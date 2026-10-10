@@ -59,7 +59,7 @@
 | Beetroot Juice | `simplerbites:beetroot_juice` | 4 | 3.2 | - |
 | Pumpkin Juice | `simplerbites:pumpkin_juice` | 4 | 3.2 | - |
 | Bamboo Juice | `simplerbites:bamboo_juice` | 2 | 0.8 | Haste (14 s; 70%); Nausea II (10 s; 6.1%) |
-| Milk Bottle | `simplerbites:milk_bottle` | 0 | 0 | - |
+| Milk Bottle | `simplerbites:milk_bottle` | 0 | 0 | Removes one random effect |
 | Cocoa Bottle | `simplerbites:cocoa_bottle` | 0 | 0 | Regeneration (8 s; 90%) |
 | Cane Syrup | `simplerbites:cane_syrup` | 5 | 1 | Speed (9 s; 90%); Jump Boost (9 s; 70%); Weakness (11 s; 87%) |
 | Cactus Tea | `simplerbites:cactus_tea` | 4 | 0 | Regeneration (10 s; 65%); Slowness (7.5 s; 35%); Weakness (12.5 s; 85%) |
