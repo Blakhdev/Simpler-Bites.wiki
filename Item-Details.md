@@ -71,3 +71,7 @@
 | Blueberry Bush | `simplerbites:blueberry_bush` |
 | Dried Rotten Flesh Block | `simplerbites:dried_rotten_flesh_block` |
 | Copper Nugget | `simplerbites:copper_nugget` |
+
+Note:
+
+The **Blueberry Bush** doesn’t deal any damage to player; it only slows them down.
