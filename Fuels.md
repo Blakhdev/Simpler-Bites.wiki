@@ -10,6 +10,9 @@ Simpler Bites lets several vanilla items burn in a furnace as fuel.
 | Plants | Selected vanilla plants and flowers listed below | 50 ticks (2.5 seconds) |
 | Weak Fuel | String, feather, cobweb, and spider eye | 60 ticks (3 seconds) |
 | Dried Rotten Flesh Block | The block made from nine Dried Rotten Flesh | 2,400 ticks (120 seconds) |
+| Hay Bale (Hay Block) | - | 1,000 ticks (50 seconds) |
+| Bee Hive | - | 400 ticks (20 seconds) |
+| Bee Nest | - | 200 ticks (10 seconds) |
 
 ## Plant Fuel List
 
