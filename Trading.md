@@ -81,6 +81,13 @@ Max Trade Uses: `3`, XP: `10`, Price Multiplier: `0.02`.
 <img width="442" height="97" alt="Snímek obrazovky 2026-10-10 160327" src="https://github.com/user-attachments/assets/f9aab8fc-2f75-43ba-95a3-c3ffb821e535" />
 
 
+Max Trade Uses: `8`, XP: `1`, Price Multiplier: `0.05`.
+
+### Mutton Stew: 
+
+`Trade level 2`
+
+<img width="438" height="95" alt="Snímek obrazovky 2026-10-11 213709" src="https://github.com/user-attachments/assets/f76f512b-2920-4f24-922f-9134f5dc7842" />
 
 
 Max Trade Uses: `8`, XP: `1`, Price Multiplier: `0.05`.
