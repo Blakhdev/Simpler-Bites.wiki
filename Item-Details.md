@@ -10,7 +10,7 @@
 | Pork Stew | `simplerbites:pork_stew` | 11 | 13.2 | - |
 | Nether Stew | `simplerbites:nether_stew` | 12 | 12 | Fire Resistance (12 s; 100%); Strength (11.5 s; 75%) |
 | Mixed Berry Salad | `simplerbites:berry_salad` | 5 | 3.3 | Glowing (10 s; 100%); Speed (5 s; 80%) |
-| Toast | `simplerbites:toasted_bread` | 6 | 7.2 | - |
+| Toasted Bread | `simplerbites:toasted_bread` | 6 | 7.2 | - |
 | Sweet Berry Cookie | `simplerbites:berry_cookie` | 2 | 1.6 | - |
 | Blueberry Cookie | `simplerbites:blueberry_cookie` | 2 | 1.6 | - |
 | Honey Cookie | `simplerbites:honey_cookie` | 4 | 3.2 | - |
@@ -21,7 +21,7 @@
 | Carrot Pie | `simplerbites:carrot_pie` | 6 | 8.4 | - |
 | Chocolate Pie | `simplerbites:chocolate_pie` | 7 | 9.8 | - |
 | Fish Pie | `simplerbites:fish_pie` | 8 | 11.2 | - |
-| Fish Soup | `simplerbites:fish_stew` | 8 | 9.6 | Water Breathing (12 s; 70%) |
+| Fish Soup | `simplerbites:fish_soup` | 8 | 9.6 | Water Breathing (12 s; 70%) |
 | Vegetable Soup | `simplerbites:vegetable_soup` | 7 | 7 | Regeneration (10 s; 100%) |
 | Potato Soup | `simplerbites:potato_soup` | 6 | 7.8 | - |
 | Pumpkin Soup | `simplerbites:pumpkin_soup` | 6 | 7.2 | - |
@@ -32,7 +32,7 @@
 | Honey Wheat Porridge | `simplerbites:honey_porridge` | 7 | 9.8 | Instant Health (instant; 80%) |
 | Fried Egg | `simplerbites:cooked_egg` | 3 | 2.4 | - |
 | Cooked Carrot | `simplerbites:cooked_carrot` | 5 | 6.1 | - |
-| Baked Beetroot | `simplerbites:cooked_beetroot` | 4 | 3.2 | - |
+| Baked Beetroot | `simplerbites:baked_beetroot` | 4 | 3.2 | - |
 | Dried Rotten Flesh | `simplerbites:dried_rotten_flesh` | 5 | 3 | Hunger (10 s; 10%) |
 | Roasted Wheat Seeds | `simplerbites:roasted_wheat_seeds` | 2 | 0.88 | - |
 | Roasted Pumpkin Seeds | `simplerbites:roasted_pumpkin_seeds` | 3 | 2.1 | - |
