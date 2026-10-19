@@ -7,7 +7,7 @@
 - Added programmer art texture for copper nugget
 - Added tag for copper nuggets `copper_nuggets.json`
 
-tags path: `data\simplerbites\tags\items`
+tags path: `simplerbites-1.0.5.jar\data\simplerbites\tags\items`
 
 **Changed**
 
