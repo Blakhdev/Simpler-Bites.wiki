@@ -1,5 +1,7 @@
 ## Composting 
 
+_The following items can be composted, along with their respective chances of increasing the composter level._
+
 | Item | Composting chance (per item) |
 |---|---:|
 | Poisonous Potato | 30% |
