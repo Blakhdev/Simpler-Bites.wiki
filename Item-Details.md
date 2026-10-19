@@ -74,4 +74,4 @@
 
 Note:
 
-The **Blueberry Bush** doesn’t deal any damage to player; it only slows them down.
+The **Blueberry Bush** doesn’t deal any damage to player & mobs; it only slows them down.
