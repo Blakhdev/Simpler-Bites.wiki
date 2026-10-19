@@ -28,6 +28,7 @@ Welcome to the official wiki for **Simpler Bites**!
 - [Advancements](Advancements)
 - [Item Details](Item-Details)
 - [Changelog](Changelog)
+- [Composting](Composting)
 - [Localization](Language-List)
 
 ## Links
