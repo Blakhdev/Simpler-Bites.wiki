@@ -3,7 +3,7 @@
 
 | Advancement | Requirement |
 | --- | --- |
-| **Breakfast** | Obtain Toasted Bread and a Fried Egg. |
+| **Breakfast** | Get a Toasted Bread and a Fried Egg. |
 | **A Seedy Mix** | Obtain all four kinds of Roasted Seeds. |
 | **A Healthy Start** | Eat a Cooked Carrot or Baked Beetroot. |
 | **A Village Tradition** | Obtain Wheat Porridge. |
