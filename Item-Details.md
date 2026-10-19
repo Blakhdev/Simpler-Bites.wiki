@@ -28,8 +28,8 @@
 | Pumpkin Seed Soup | `simplerbites:pumpkin_seed_soup` | 8 | 8 | Speed (5.5 s; 100%) |
 | Carrot Soup | `simplerbites:carrot_soup` | 6 | 9.6 | - |
 | Potato Stew | `simplerbites:potato_stew` | 8 | 9.6 | - |
-| Wheat Porridge | `simplerbites:porridge` | 6 | 8.4 | - |
-| Honey Wheat Porridge | `simplerbites:honey_porridge` | 7 | 9.8 | Instant Health (instant; 80%) |
+| Wheat Porridge | `simplerbites:porridge` | 6 | 7.2 | - |
+| Honey Wheat Porridge | `simplerbites:honey_porridge` | 7 | 8.4 | Instant Health (instant; 80%) |
 | Fried Egg | `simplerbites:cooked_egg` | 3 | 2.4 | - |
 | Cooked Carrot | `simplerbites:cooked_carrot` | 5 | 6.1 | - |
 | Baked Beetroot | `simplerbites:baked_beetroot` | 4 | 3.2 | - |
@@ -56,7 +56,7 @@
 | Glow Berry Juice | `simplerbites:glow_berry_juice` | 3 | 1.8 | Glowing (15 s; 89%) |
 | Blueberry Juice | `simplerbites:blueberry_juice` | 3 | 1.2 | Speed (10 s; 70%); Resistance (5 s; 70%) |
 | Melon Juice | `simplerbites:melon_juice` | 3 | 0.18 | - |
-| Beetroot Juice | `simplerbites:beetroot_juice` | 4 | 3.2 | - |
+| Beetroot Juice | `simplerbites:beetroot_juice` | 2 | 1.2 | - |
 | Pumpkin Juice | `simplerbites:pumpkin_juice` | 4 | 3.2 | - |
 | Bamboo Juice | `simplerbites:bamboo_juice` | 2 | 0.8 | Haste (14 s; 70%); Nausea II (10 s; 6.1%) |
 | Milk Bottle | `simplerbites:milk_bottle` | 0 | 0 | Removes one random effect |
