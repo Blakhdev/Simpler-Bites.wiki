@@ -1,5 +1,24 @@
 # Changelog
 
+## v1.0.5 – October 19, 2026
+
+**Added**
+
+- Added programmer art texture for copper nugget
+- Added tag for copper nuggets `copper_nuggets.json`
+
+tags path: `data\simplerbites\tags\items`
+
+**Changed**
+
+- Changed Baked Beetroot ID from cooked_beetroot to baked_beetroot
+- Changed Fish Soup ID from fish_stew to fish_soup
+- Renamed Toast and ID to Toasted Bread
+- Slightly adjusted Porridge & Beetroot juice stats
+- Fish Soup trade price from 3 emeralds to 5 emeralds
+- Reduced Dried Rotten Flesh BurnTime from 2400 to 2000 ticks
+- Slightly changed green apple, toasted bread, cooked carrot, baked beetroot textures
+
 ## v1.0.4 – October 9, 2026
 
 **Added**
